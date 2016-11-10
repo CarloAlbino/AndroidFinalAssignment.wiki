@@ -34,6 +34,7 @@ Used to display an image to scale with the screen and with a preserved aspect ra
 ### Best used to display images onto the screen.
 
 **example:**
+
     public void present(float deltaTime) {
         Graphics g = game.getGraphics();
         Pixmap background = g.newPixmap("background.png", Graphics.PixmapFormat.RGB565);
@@ -83,6 +84,7 @@ Used to display an image stretched to the given dimension.  Left, Top, Right, Bo
 ### Best use is for background images to always fill the whole screen.
 
 **example:**
+
     public void present(float deltaTime) {
         Graphics g = game.getGraphics();
         Pixmap background = g.newPixmap("background.png", Graphics.PixmapFormat.RGB565);
