@@ -1,6 +1,6 @@
 # public void drawPixmap(Pixmap pixmap, int x, int y, int srcX, int srcY, int srcWidth, int srcHeight, int screenW, int screenH, int bgRatio)
 
-### Public Method in Android Graphics implemented from Graphics
+### Public Method in the AndroidGraphics class implementing the Graphics interface
 Displays an image and scales the image to the screen.  The x and y are the position of the screen (in percentage of the screen) to place the image.
 
     // Modified by Carlo - 2016
