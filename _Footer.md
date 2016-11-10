@@ -1,1 +1,1 @@
-[**[HOME]**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/Wiki-Home)
+[**[HOME]**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki)
