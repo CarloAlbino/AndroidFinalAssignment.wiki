@@ -46,7 +46,7 @@ Used to display an image to scale with the screen and with a preserved aspect ra
         g.drawPixmap(playButton, 10, 25, 0, 0, playButton.getWidth(), playButton.getHeight(), g.getWidth(), g.getHeight(), bgToScreenRatio);
     }
 
-***
+* * *
 
 # public void drawPixmap(Pixmap pixmap, int left, int top, int right, int bottom, int srcX, int srcY, int srcWidth, int srcHeight, int screenW, int screenH)
 
@@ -91,4 +91,4 @@ Used to display an image stretched to the given dimension.  Left, Top, Right, Bo
         g.drawPixmap(background, 0, 0, 100, 100, 0, 0, background.getWidth(), background.getHeight(), g.getWidth(), g.getHeight());
     }
 
-***
+* * *
