@@ -81,7 +81,7 @@ Used to display an image stretched to the given dimension.  Left, Top, Right, Bo
         canvas.drawBitmap(((AndroidPixmap) pixmap).bitmap, srcRect, dstRect, null);
     }
 
-### Best use is for background images to always fill the whole screen.
+### Best used to display background images and for them to always fill the whole screen.
 
 **example:**
 
@@ -94,3 +94,4 @@ Used to display an image stretched to the given dimension.  Left, Top, Right, Bo
     }
 
 * * *
+
