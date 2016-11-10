@@ -2,7 +2,7 @@
 
 ### Public Method in Android Graphics implemented from Graphics
 
-    ` // Modified by Carlo - 2016
+    // Modified by Carlo - 2016
     // pixmap is the bitmap, image to display
     // x and y are the position in the screen of the bitmap
     // srcX and srcY are the start position of what to draw in the bitmap
@@ -25,4 +25,4 @@
 
         // Draw the image
         canvas.drawBitmap(((AndroidPixmap) pixmap).bitmap, srcRect, dstRect, null);
-    }`
+    }
