@@ -1,5 +1,5 @@
 #### Custom Functions
-[public void drawNumber()](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/publci-void-drawNumber)
+[public void drawNumber()](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-void-drawNumber())
 
 [public void drawPixmap()](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-void-drawPixmap())
 
