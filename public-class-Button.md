@@ -4,7 +4,7 @@
 
 [**Create and draw a button example**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-class-Button#creating-and-drawing-a-button)
 
-[**Detect a touch example**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-class-Button#detecting-a-click-on-a-button)
+[**Detect a touch example**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-class-Button#detecting-a-touch-on-a-button)
 
 **Import:** import com.robomigos.squadgames.robomigos.Button;
 
