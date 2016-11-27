@@ -2,7 +2,9 @@
 
 **NOTE:** The pressed/not pressed states are purely for aesthetics purposes.  If there is no pressed art, pass in the normal art twice. (Carlo's note: a second constructor should probably be created)
 
-[**Create and Draw a button example**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-class-Button#creating-and-drawing-a-button)
+[**Create and draw a button example**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-class-Button#creating-and-drawing-a-button)
+
+[**Detect a touch example**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-class-Button#detecting-a-click-on-a-button)
 
 **Import:** import com.robomigos.squadgames.robomigos.Button;
 
@@ -142,7 +144,7 @@
         startButton.Draw();
     }
 
-### Detecting a click on a button
+### Detecting a touch on a button
 **Example continued from above:**
     
     public void update(float deltaTime) 
