@@ -1,5 +1,8 @@
 #### Custom Functions
+[public void drawNumber()](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/publci-void-drawNumber)
+
 [public void drawPixmap()](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-void-drawPixmap())
+
 #### Custom Classes
 [public class Data](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-class-DataClass)
 
