@@ -2,7 +2,7 @@
 
 **NOTE:** The pressed/not pressed states are purely for aesthetics purposes.  If there is no pressed art, pass in the normal art twice. (Carlo's note: a second constructor should probably be created)
 
-See below for usage examples.
+[**Create and Draw a button example**](https://github.com/CarloAlbino/AndroidFinalAssignment/wiki/public-class-Button#creating-and-drawing-a-button)
 
 **Import:** import com.robomigos.squadgames.robomigos.Button;
 
