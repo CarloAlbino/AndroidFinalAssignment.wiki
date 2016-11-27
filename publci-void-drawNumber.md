@@ -1,6 +1,8 @@
 #public void drawNumber(Pixmap pixmap, int x, int y, int srcX, int srcY, int srcWidth, int srcHeight, int multiplier)
 
-Carlo's Note: I created this to more easily draw numbers.  Its only real use is in the NumbersDisplay class.
+**Public Method in the AndroidGraphics class implementing the Graphics interface**
+
+Carlo's Note: I created this to more easily draw numbers.  Its only real use is in the NumbersDisplay class.  It allows a number pixmap to be drawn and scaled when a font size is passed into it (multiplier).
 
 		@Override
 		public void drawNumber(Pixmap pixmap, int x, int y, int srcX, int srcY, int srcWidth, int srcHeight, int multiplier) {
