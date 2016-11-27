@@ -1,5 +1,3 @@
-# public class Vector2i
-
 ### A class used to store 2 an X andY integer
 
     public class Vector2i {
