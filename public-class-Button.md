@@ -2,6 +2,8 @@
 
 **NOTE:** The pressed/not pressed states are purely for aesthetics purposes.  If there is no pressed art, pass in the normal art twice. (Carlo's note: a second constructor should probably be created)
 
+See below for usage examples.
+
 **Import:** import com.robomigos.squadgames.robomigos.Button;
 
 	public class Button {
