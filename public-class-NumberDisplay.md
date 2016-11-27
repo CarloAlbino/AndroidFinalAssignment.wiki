@@ -4,6 +4,8 @@ It contains similar members and functions as the Button class. (Carlo's note: Bu
 
 Similar to the Button class most of the information needed is passed in through the constructor when initializing the NumberDisplay.  The actual number and font size are passed into the Draw method allowing changes every tick.
 
+**Import:** import com.robomigos.squadgames.robomigos.NumberDisplay;
+
 **See Below for a usage example**
 
 	public class NumberDisplay {
