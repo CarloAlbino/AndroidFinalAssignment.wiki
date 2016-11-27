@@ -1,8 +1,6 @@
-# public class Button
-
 ### A class that holds the information and draws the button's image onto the screen
 
-**NOTE:** The pressed/not pressed states are purely for aesthetics purposes.  If there is no pressed art pass in the normal art twice. (Carlo's note: a second contructor should probably be created)
+**NOTE:** The pressed/not pressed states are purely for aesthetics purposes.  If there is no pressed art, pass in the normal art twice. (Carlo's note: a second constructor should probably be created)
 
 	public class Button {
 
