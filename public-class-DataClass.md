@@ -22,7 +22,6 @@ Use:
 
 Note: We shouldn't overuse this, but of course let's make sure the player does not lose their progress.
 
-
 ***
 
 **All the getter methods**
@@ -48,7 +47,6 @@ Use:
 
     currentLevel = game.getData().GetPetLevel();
 
-
 ***
 
 **public void SetPetChoice(int choice)**
@@ -65,25 +63,34 @@ Use:
 - Pass in any new Exp.  The method will do the calculations for any new level reached.
 
 ***
+
 **public void AddHappiness(float hapinessDiff)**
 - Pass in a float between 0.0f and 1.0f
 - Pass in a positive number to increase happiness
 - Pass in a negative number to lower the happiness
+
+***
 
 **public void AddHunger(float hungerDiff)**
 - Pass in a float between 0.0f and 1.0f
 - Pass in a positive number to increase hunger
 - Pass in a negative number to lower the hunger
 
+***
+
 **public void AddHP(int hpDiff)**
 - Pass in an int
 - Pass in a positive number to increase health (ex: potions)
 - Pass in a negative number to decrease health (ex: damage)
 
+***
+
 **public void AddMoney(int moneyDiff)**
 - Pass in an int
 - Pass in a positive number to increase money (ex: win a battle)
 - Pass in a negative number to decrease money (ex: buy something)
+
+***
 
 **Manipulating the inventory**
 - There are 5 different items currently, this system may change in the future.
