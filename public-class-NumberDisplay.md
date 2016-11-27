@@ -113,7 +113,7 @@ Similar to the Button class most of the information needed is passed in through 
 
 ***
 
-## Creating a NumberDisplay and drawing it
+## Creating and drawing a NumberDisplay object
 
 **Example:**
 Read the comments for an explanation of what to do.
