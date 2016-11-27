@@ -4,7 +4,7 @@ It contains similar members and functions as the Button class. (Carlo's note: Bu
 
 Similar to the Button class most of the information needed is passed in through the constructor when initializing the NumberDisplay.  The actual number and font size are passed into the Draw method allowing changes every tick.
 
-** See Below for a usage example **
+**See Below for a usage example**
 
 	public class NumberDisplay {
 		private Graphics graphics;
@@ -15,9 +15,9 @@ Similar to the Button class most of the information needed is passed in through 
 		private int srcWidth, srcHeight;
 		private int screenWidth, screenHeight;
 		private float bgRatio;
-		private int charW;
-		private int numberLength;
-		private int fontSize;
+		private int charW;        // Width of the characters
+		private int numberLength; // Length of the number (number of characters)
+		private int fontSize;     // Size of the font
 
 		public NumberDisplay(Graphics GRAPHICS, Pixmap FONT, int LEFT, int TOP, int SRCX, int SRCY, int SCREENW, int SCREENH, float BGRATIO)
 		{
@@ -110,4 +110,66 @@ Similar to the Button class most of the information needed is passed in through 
 		}
 	}
 
+
+***
+
+## Creating a NumberDisplay and drawing it
+
+**Example:**
+Read the comments for an explanation of what to do.
+
+	public class NewScreen extends Screen {
+
+		// Screen's member variables
+		
+		// Background
+		private static Pixmap background;
+		
+		// For numbers
+		private Pixmap numberFont;	// The PNG of the numbers
+		private NumberDisplay scoreDisplay;	// The NumberDisplay object
+		
+		// Player's score
+		private int score;
+		
+		// Time
+		private float time;
+		
+		// The screen's constructor
+		public NewScreen(Game game)
+		{
+			super(game);
+			Graphics g = game.getGraphics();
+
+			// Load the bitmaps
+			background = g.newPixmap("MenuBackground.png", Graphics.PixmapFormat.RGB565); 
+			numberFont = g.newPixmap("numbersBlack.png", Graphics.PixmapFormat.ARGB4444);
+			
+			// Get the background to screen ratio
+			bgToScreenRatio = (float)g.getHeight() / (float)background.getHeight(); // Have this line in each screen constructor after background is set
+			
+			// Here set the position of the NumberDisplay, like other images it takes in the top and left screen percentages
+			// In this case at 25% from the left and 90% from the top
+			scoreDisplay = new NumberDisplay(g, testFont, 25, 90, 0, 0, g.getWidth(), g.getHeight(), bgToScreenRatio);
+		}
+		
+		@Override
+		public void update(float deltaTime) {
+			time += deltaTime;
+			
+			if((int)time % 2 == 0)
+			{
+				score++;	// Add 1 to the score every time the time is divisible by 2
+			}
+		}
+		
+		@Override
+		public void present(float deltaTime) {
+			Graphics g = game.getGraphics();
+			g.drawPixmap(background, 0, 0, 100, 100, 0, 0, background.getWidth(), background.getHeight(), g.getWidth(), g.getHeight());
+			
+			// Draw the number
+			scoreDisplay.Draw(Integer.toString(score), 3); // Convert the score to a string and the font size is 3
+		}
+	}
 
