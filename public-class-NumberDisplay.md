@@ -1,3 +1,11 @@
+## The NumberDisplay class displays numbers passed into it in the form of strings.
+
+It contains similar members and functions as the Button class. (Carlo's note: Button and NumberDisplay should really be children of the same class.  Perhaps a UIDisplay class)
+
+Similar to the Button class most of the information needed is passed in through the constructor when initializing the NumberDisplay.  The actual number and font size are passed into the Draw method allowing changes every tick.
+
+** See Below for a usage example **
+
 	public class NumberDisplay {
 		private Graphics graphics;
 		private Pixmap numberFont;
@@ -100,5 +108,6 @@
 			screenTop = (int)((top * 0.01f) * screenHeight);
 			screenBottom = (int)((bottom * 0.01f) * screenHeight);
 		}
-
 	}
+
+
